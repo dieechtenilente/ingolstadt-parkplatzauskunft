@@ -1,0 +1,1 @@
+ghcr.io/dieechtenilente/ingolstadt-parkplatzauskunft/ingolstadt-parkplatzauskunft:261202
