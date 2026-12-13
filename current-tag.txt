@@ -1,1 +1,1 @@
-ghcr.io/dieechtenilente/ingolstadt-parkplatzauskunft/ingolstadt-parkplatzauskunft:261206
+ghcr.io/dieechtenilente/ingolstadt-parkplatzauskunft/ingolstadt-parkplatzauskunft:261213
